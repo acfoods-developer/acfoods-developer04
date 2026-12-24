@@ -1,0 +1,12 @@
+# Copy to .dev.vars for local wrangler dev (NEVER commit .dev.vars)
+SESSION_SECRET=change-me-to-a-long-random-hex-secret-in-production
+BOOTSTRAP_ADMIN_PASSWORD=change-me-on-first-boot
+
+# Option A: Google Drive OAuth 2.0 (recommended for Personal Google Drive)
+# GDRIVE_CLIENT_ID=
+# GDRIVE_CLIENT_SECRET=
+# GDRIVE_REFRESH_TOKEN=
+
+# Option B: Google Apps Script Bridge (alternative zero-GCP setup)
+# GDRIVE_BRIDGE_URL=
+# GDRIVE_BRIDGE_TOKEN=

@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "A&C Foods Supply — ระบบเบิกตะกร้าและวัสดุ",
+  "short_name": "เบิกตะกร้าและวัสดุ",
+  "description": "ระบบเบิกตะกร้าและวัสดุ คลังสินค้า A&C Foods Supply",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eef4fc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
