@@ -1,0 +1,36 @@
+{
+  "name": "ac-basket-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite",
+    "dev": "vite build && wrangler dev",
+    "build:client": "vite build",
+    "build": "vite build && tsc --noEmit -p tsconfig.worker.json && tsc --noEmit -p tsconfig.client.json",
+    "typecheck": "tsc --noEmit -p tsconfig.worker.json && tsc --noEmit -p tsconfig.client.json",
+    "cf-typegen": "wrangler types",
+    "db:migrate:local": "wrangler d1 migrations apply ac-basket-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply ac-basket-db --remote",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "hono": "^4.13.19",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "puppeteer-core": "^24.43.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7",
+    "wrangler": "4.80.0"
+  }
+}
